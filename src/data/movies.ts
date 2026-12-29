@@ -7,6 +7,7 @@ export const movies: Movie[] = [
     genre: "Tình cảm",
     duration: 110,
     posterUrl: "https://placehold.co/300x450?text=Phim+1",
+    description: "Hai người lạ gặp nhau trong một đêm mưa ở thành phố.",
   },
   {
     id: 2,
@@ -14,6 +15,7 @@ export const movies: Movie[] = [
     genre: "Phiêu lưu",
     duration: 125,
     posterUrl: "https://placehold.co/300x450?text=Phim+2",
+    description: "Một nhóm bạn lạc vào khu rừng không có trên bản đồ.",
   },
   {
     id: 3,
@@ -21,6 +23,7 @@ export const movies: Movie[] = [
     genre: "Hành động",
     duration: 98,
     posterUrl: "https://placehold.co/300x450?text=Phim+3",
+    description: "Chuyên gia giải mã chạy đua với thời gian để cứu thành phố.",
   },
   {
     id: 4,
@@ -28,5 +31,6 @@ export const movies: Movie[] = [
     genre: "Kinh dị",
     duration: 102,
     posterUrl: "https://placehold.co/300x450?text=Phim+4",
+    description: "Gia đình trẻ chuyển đến căn nhà đã bỏ trống nhiều năm.",
   },
 ];
