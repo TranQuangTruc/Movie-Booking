@@ -1,0 +1,15 @@
+:root {
+  --color-bg: #0f1115;
+  --color-surface: #1a1d24;
+  --color-text: #f2f2f2;
+  --color-muted: #9aa0ab;
+  --color-primary: #e50914;
+
+  --sp-sm: 8px;
+  --sp-md: 16px;
+  --sp-lg: 32px;
+
+  --fs-sm: 14px;
+  --fs-md: 16px;
+  --fs-lg: 22px;
+}
