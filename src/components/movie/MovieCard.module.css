@@ -4,6 +4,17 @@
   height: 355px;
   overflow: hidden;
   border-radius: var(--sp-sm);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.card:hover,
+.card:focus-visible {
+  transform: translateY(calc(-1 * var(--sp-md)));
+  box-shadow:
+    0 0 0 2px var(--color-primary),
+    0 var(--sp-md) var(--sp-lg) rgba(229, 9, 20, 0.6);
 }
 
 .poster {
@@ -11,4 +22,10 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
 }
