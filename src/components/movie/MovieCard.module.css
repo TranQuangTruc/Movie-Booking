@@ -1,22 +1,14 @@
 .card {
   display: block;
+  width: 240px;
+  height: 355px;
   overflow: hidden;
   border-radius: var(--sp-sm);
-  background: var(--color-surface);
 }
 
 .poster {
   display: block;
   width: 100%;
-  aspect-ratio: 2 / 3;
+  height: 100%;
   object-fit: cover;
-}
-
-.info {
-  padding: var(--sp-md);
-}
-
-.info p {
-  font-size: var(--fs-sm);
-  color: var(--color-muted);
 }

@@ -1,9 +1,29 @@
 .title {
   margin-bottom: var(--sp-md);
+  text-align: center;
 }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  grid-template-columns: repeat(4, 240px);
+  justify-content: center;
   gap: var(--sp-lg);
+}
+
+@media (max-width: 1119px) {
+  .grid {
+    grid-template-columns: repeat(3, 240px);
+  }
+}
+
+@media (max-width: 847px) {
+  .grid {
+    grid-template-columns: repeat(2, 240px);
+  }
+}
+
+@media (max-width: 575px) {
+  .grid {
+    grid-template-columns: 240px;
+  }
 }
