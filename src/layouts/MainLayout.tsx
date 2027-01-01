@@ -18,7 +18,7 @@ export default function MainLayout() {
         <Outlet />
       </main>
 
-      <footer className={styles.footer}>© 2026 MovieBooking</footer>
+      <footer className={styles.footer}>© 2027 MovieBooking</footer>
     </div>
   );
 }
